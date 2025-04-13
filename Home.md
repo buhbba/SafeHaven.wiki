@@ -17,5 +17,3 @@ Navigate through the sections of the ethical business plan using the links below
 * **[OKR 2: Data Access Dashboard](OKR-2-‐-Data-Access-Dashboard)**: Outlines the plan for a user-controlled data dashboard, including objectives, metrics, ethical considerations, and safeguards.
 * **[OKR 3: Reduce Energy Consumption](OKR-3-‐-Reduce-Energy-Consumption)**: Focuses on the objective to reduce household energy consumption via SafeHaven, including metrics, ethical impacts, and safeguards.
 * **[OKR 4: Enhance Smart Home Assistant Performance](OKR-4-‐-Enhance-Smart-Home-Assistant-Performance)**: Describes the goals for improving SafeHaven's NLP and responsiveness, along with metrics, ethical considerations, and safeguards.
-
-*(**Important:** Double-check the exact filenames GitHub created for your pages. Go to your wiki, view a page, and look at the URL in your browser's address bar. The last part of the URL before any `?` or `#` is usually the filename you need to use in the links, without the `.md` extension. Adjust the links above if they differ slightly, for example, in capitalization or how punctuation like `:` or `-` was handled.)*
