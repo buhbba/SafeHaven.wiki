@@ -99,4 +99,4 @@ To manage risks (privacy, transparency, data retention, conflicts), effective sa
 * **Design:** Data Protection Lawyers (regulations), Cybersecurity/Software Engineers (secure controls), User Advocacy Groups (user rights/options).
 * **Measure Effectiveness:** % of users revoking third-party access, legal complaints (unauthorized sharing), user confidence surveys.
 
-**Conclusion:** These safeguards enhance transparency and accessibility, giving users control. Ethical design, external accountability, and privacy-first policies mitigate risks and ensure compliance with standards like GDPR, CCPA, and IEEE.
+**Conclusion:** These safeguards enhance transparency and accessibility, giving users control. Ethical design, external accountability, and privacy-first policies mitigate risks and ensure compliance with standards like GDPR, CCPA, and IEEE [5].
