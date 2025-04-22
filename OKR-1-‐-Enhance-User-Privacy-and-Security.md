@@ -34,4 +34,4 @@ SafeHaven's use of edge computing raises ethical concerns like data privacy, sec
 
 ## 1.C.1.4 Ethical Safeguard
 
-To protect privacy and avoid bias, Sentinel Sphere Inc. will inform users clearly about data usage via consent forms and real-time notifications. AI systems will be trained on diverse datasets to prevent bias. We will collaborate with privacy, cybersecurity, and ethical specialists to implement these safeguards. Effectiveness will be measured through user feedback to ensure data security and user trust, aligning with IEEE ethical guidelines for AI systems.
+To protect privacy and avoid bias, Sentinel Sphere Inc. will inform users clearly about data usage via consent forms and real-time notifications. AI systems will be trained on diverse datasets to prevent bias. We will collaborate with privacy, cybersecurity, and ethical specialists to implement these safeguards. Effectiveness will be measured through user feedback to ensure data security and user trust, aligning with IEEE ethical guidelines for AI systems [2].
