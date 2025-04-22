@@ -46,7 +46,7 @@ Experiments will assess adoption rates, usability, and sentiment.
 
 ## 1.C.2.3 Ethical Impact(s)/Issue(s)
 
-The dashboard promotes user control and trust through transparency. Ethical considerations include privacy protection, data security, accessibility, and regulatory compliance. Risks arise if implementation fails or business needs conflict with security. Data misuse remains a risk even with transparency, as shown by the Facebook-Cambridge Analytica scandal where data remained accessible despite user beliefs. Users might think data is fully deleted when backups or metadata persist.
+The dashboard promotes user control and trust through transparency. Ethical considerations include privacy protection, data security, accessibility, and regulatory compliance. Risks arise if implementation fails or business needs conflict with security. Data misuse remains a risk even with transparency, as shown by the Facebook-Cambridge Analytica scandal where data remained accessible despite user beliefs. Users might think data is fully deleted when backups or metadata persist [3].
 
 **Potential Ethical Scenarios:**
 
