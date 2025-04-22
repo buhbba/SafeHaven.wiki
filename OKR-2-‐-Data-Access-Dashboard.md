@@ -50,7 +50,7 @@ The dashboard promotes user control and trust through transparency. Ethical cons
 
 **Potential Ethical Scenarios:**
 
-1.  **Data Retention After "Deletion":** Users believe data is erased, but backups remain. This creates a false sense of security and distrust. Unauthorized access could lead to user harm.
+1.  **Data Retention After "Deletion":** Users believe data is erased, but backups remain. This creates a false sense of security and distrust. Unauthorized access could lead to user harm [4].
 2.  **Unclear/Complex Interface:** Difficult navigation prevents efficient data management, burdening less tech-savvy users and raising accessibility issues. Poor design can act as a dark pattern, hindering user control.
 3.  **Conflicts of Interest:** The company might be incentivized to retain data for analytics/ads, conflicting with deletion requests. Policies might make full deletion difficult (multiple steps, long waits) if profit is prioritized over privacy.
 4.  **Third-Party Data Sharing Risks:** Data deleted from the platform might still exist with third-party partners (advertisers, etc.), leading to ongoing privacy risks unknown to the user.
