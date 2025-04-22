@@ -18,7 +18,7 @@ This approach will help us ensure that our privacy enhancements are working effe
 
 ## 1.C.1.3 Ethical Impact(s)/Issue(s)
 
-SafeHaven's use of edge computing raises ethical concerns like data privacy, security, and automation biases. Unauthorized data access or misuse could compromise privacy, and automated decisions might introduce biases. The *Carpenter v. United States* (2018) case highlights the legal importance of protecting personal data, requiring warrants for cell phone location data access.
+SafeHaven's use of edge computing raises ethical concerns like data privacy, security, and automation biases. Unauthorized data access or misuse could compromise privacy, and automated decisions might introduce biases. The *Carpenter v. United States* (2018) case highlights the legal importance of protecting personal data, requiring warrants for cell phone location data access [1].
 
 **Ethical Impact Risk Table:**
 
