@@ -7,7 +7,7 @@ At Sentinel Sphere Inc., our core values serve as the foundation of every innova
 2.B. Motivation
     
    What drives Sentinel Sphere Inc. is to develop technology that truly serves people, not corporations, not algorithms, but real, everyday individuals. We want to develop intelligent systems that will improve lives while keeping boundaries in mind. We are passionate about helping people feel safe, understood, and in control within their homes. Our passion comes from solving hard problems ethically, from developing AI that doesn’t just work efficiently but does so while honoring the user’s right to privacy and transparency.  
-    What we fear is becoming what we set out to challenge. We fear a future where convenience overshadows privacy, where smart technology becomes synonymous with surveillance. We are wary of trends that prioritize profit over ethics, and we are constantly vigilant against the temptation to cut corners or compromise our values. This fear does not paralyze us; instead, it pushes us to be more thoughtful, more innovative, and more transparent. It reinforces our belief that ethical technology is not just possible—it is necessary.
+    What we fear is becoming what we set out to challenge. We fear a future where convenience overshadows privacy, where smart technology becomes a form of surveillance.  We are on alert of trends that prioritize profit over ethics, and we are constantly vigilant against the temptation to cut corners or compromise our values. This fear does not paralyze us; instead, it pushes us to be more thoughtful, more innovative, and more transparent. It reinforces our belief that ethical technology is not just possible—it is necessary.
 
 
 2.C. Summary
