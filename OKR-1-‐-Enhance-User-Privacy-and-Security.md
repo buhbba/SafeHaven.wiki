@@ -18,7 +18,7 @@ This approach will help us ensure that our privacy enhancements are working effe
 
 ## 1.C.1.3 Ethical Impact(s)/Issue(s)
 
-SafeHaven's use of edge computing raises ethical concerns like data privacy, security, and automation biases. Unauthorized data access or misuse could compromise privacy, and automated decisions might introduce biases. The *Carpenter v. United States* (2018) case highlights the legal importance of protecting personal data, requiring warrants for cell phone location data access [1].
+SafeHaven's use of edge computing raises ethical concerns like data privacy, security, and automation biases. Unauthorized data access or misuse could compromise privacy, and automated decisions might introduce biases. The *Carpenter v. United States* (2018) case highlights the legal importance of protecting personal data, requiring warrants for cell phone location data access.
 
 **Ethical Impact Risk Table:**
 
@@ -34,4 +34,4 @@ SafeHaven's use of edge computing raises ethical concerns like data privacy, sec
 
 ## 1.C.1.4 Ethical Safeguard
 
-To protect privacy and avoid bias, Sentinel Sphere Inc. will inform users clearly about data usage via consent forms and real-time notifications. AI systems will be trained on diverse datasets to prevent bias. We will collaborate with privacy, cybersecurity, and ethical specialists to implement these safeguards. Effectiveness will be measured through user feedback to ensure data security and user trust, aligning with IEEE ethical guidelines for AI systems [2].
+To protect privacy and avoid bias, Sentinel Sphere Inc. will inform users clearly about data usage via consent forms and real-time notifications. AI systems will be trained on diverse datasets to prevent bias. We will collaborate with privacy, cybersecurity, and ethical specialists to implement these safeguards. Effectiveness will be measured through user feedback to ensure data security and user trust, aligning with IEEE ethical guidelines for AI systems.
