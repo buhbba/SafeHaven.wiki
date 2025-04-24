@@ -32,8 +32,8 @@ Implementing smart home automation for energy reduction raises ethical concerns 
 **Key Concerns:**
 
 * **Data Privacy & Security:** A primary concern. Energy usage data (from meters, switches, thermostats) used for recommendations could be insecurely handled, sold to third parties, or used for manipulation if not protected.
-    * *Real-world Example:* Apple paid $95M over Siri capturing private conversations potentially heard by employees and used by advertisers for targeting. This erodes trust; users expect privacy[6].
-    * *Smart Thermostat Data:* Smart thermostats collect settings, environmental info, etc., which can be leveraged by third parties for marketing, leading to targeted ads[7]. This Sentinel Sphere will work to keep data private and secure.
+    * *Real-world Example:* Apple paid $95M over Siri capturing private conversations potentially heard by employees and used by advertisers for targeting. This erodes trust; users expect privacy.
+    * *Smart Thermostat Data:* Smart thermostats collect settings, environmental info, etc., which can be leveraged by third parties for marketing, leading to targeted ads. This Sentinel Sphere will work to keep data private and secure.
 * **Financial & Conflicting Interest Risks:** Partnerships with energy companies could create conflicts if SafeHaven optimizations benefit consumers (reducing usage/profit) over the companies. Transparency and balancing interests are crucial. Unexpected algorithm errors or hidden partner fees could create costs for users. Energy providers might have incentives not aligned with maximum consumer savings.
 
 **Expected Ethical Impact Risk Table:**
@@ -62,7 +62,7 @@ Primary concerns involve handling sensitive user data (energy patterns, device u
 
 **Safeguards:**
 
-1.  **End-to-End Encryption & Edge Computing:** To mitigate data handling risks. Edge computing processes data locally, reducing transmission to external servers and enhancing security. Specialists and engineers will implement these features. This also reduces third-party data access for marketing. It has emerged as a way to ensure a higher sense of data security by reducing reliance on cloud servers [8].
+1.  **End-to-End Encryption & Edge Computing:** To mitigate data handling risks. Edge computing processes data locally, reducing transmission to external servers and enhancing security. Specialists and engineers will implement these features. This also reduces third-party data access for marketing. It has emerged as a way to ensure a higher sense of data security by reducing reliance on cloud servers.
     * **Measure Effectiveness:** Monthly security audits, data breach monitoring, customer surveys on privacy policies/practices.
 2.  **Independent Ethics Review Board:** To oversee data policies, review algorithmic fairness, and address user concerns. The board will include legal experts, consumer advocates, tech experts, and ethicists. It will review policies/concerns and provide recommendations.
     * **Measure Effectiveness:** Audit tracking issues raised/actions taken; public perception surveys regarding data policies.
