@@ -40,7 +40,7 @@ Metrics focus on command accuracy, response time, and user satisfaction.
 Ethical issues may arise during development and use.
 
 * **Data Privacy and Security:** Vulnerabilities in local devices or data transmission could compromise sensitive user information (preferences, voice data).
-    * **Potential Ethical Scenario:** Flaws in encryption could expose sensitive data, breaching user trust. *Example:* Apple contractors listened to private Siri recordings [9].
+    * **Potential Ethical Scenario:** Flaws in encryption could expose sensitive data, breaching user trust. *Example:* Apple contractors listened to private Siri recordings.
 
 **Expected Ethical Impact Risk Table:**
 
