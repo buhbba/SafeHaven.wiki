@@ -46,11 +46,11 @@ Experiments will assess adoption rates, usability, and sentiment.
 
 ## 1.C.2.3 Ethical Impact(s)/Issue(s)
 
-The dashboard promotes user control and trust through transparency. Ethical considerations include privacy protection, data security, accessibility, and regulatory compliance. Risks arise if implementation fails or business needs conflict with security. Data misuse remains a risk even with transparency, as shown by the Facebook-Cambridge Analytica scandal where data remained accessible despite user beliefs. Users might think data is fully deleted when backups or metadata persist [3].
+The dashboard promotes user control and trust through transparency. Ethical considerations include privacy protection, data security, accessibility, and regulatory compliance. Risks arise if implementation fails or business needs conflict with security. Data misuse remains a risk even with transparency, as shown by the Facebook-Cambridge Analytica scandal where data remained accessible despite user beliefs. Users might think data is fully deleted when backups or metadata persist.
 
 **Potential Ethical Scenarios:**
 
-1.  **Data Retention After "Deletion":** Users believe data is erased, but backups remain. This creates a false sense of security and distrust. Unauthorized access could lead to user harm [4].
+1.  **Data Retention After "Deletion":** Users believe data is erased, but backups remain. This creates a false sense of security and distrust. Unauthorized access could lead to user harm.
 2.  **Unclear/Complex Interface:** Difficult navigation prevents efficient data management, burdening less tech-savvy users and raising accessibility issues. Poor design can act as a dark pattern, hindering user control.
 3.  **Conflicts of Interest:** The company might be incentivized to retain data for analytics/ads, conflicting with deletion requests. Policies might make full deletion difficult (multiple steps, long waits) if profit is prioritized over privacy.
 4.  **Third-Party Data Sharing Risks:** Data deleted from the platform might still exist with third-party partners (advertisers, etc.), leading to ongoing privacy risks unknown to the user.
@@ -99,4 +99,4 @@ To manage risks (privacy, transparency, data retention, conflicts), effective sa
 * **Design:** Data Protection Lawyers (regulations), Cybersecurity/Software Engineers (secure controls), User Advocacy Groups (user rights/options).
 * **Measure Effectiveness:** % of users revoking third-party access, legal complaints (unauthorized sharing), user confidence surveys.
 
-**Conclusion:** These safeguards enhance transparency and accessibility, giving users control. Ethical design, external accountability, and privacy-first policies mitigate risks and ensure compliance with standards like GDPR, CCPA, and IEEE [5].
+**Conclusion:** These safeguards enhance transparency and accessibility, giving users control. Ethical design, external accountability, and privacy-first policies mitigate risks and ensure compliance with standards like GDPR, CCPA, and IEEE.
