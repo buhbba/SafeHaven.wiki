@@ -8,7 +8,7 @@ Sentinel Sphere Inc. is focused on redefining smart home technology by prioritiz
 
 Our mission is to lead the smart home industry by fostering trust and enabling users to create secure, personalized living spaces, while also contributing to sustainability through energy efficiency.
 
-Team Members: Thai Saetern, Yoel Kaleb, Robert Gutierrez, Kevin Lam
+Founders: Thai Saetern, Yoel Kaleb, Robert Gutierrez, Kevin Lam
 ## Wiki Pages
 
 Navigate through the sections of the ethical business plan using the links below:
