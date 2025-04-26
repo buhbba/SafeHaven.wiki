@@ -19,6 +19,6 @@ Navigate through the sections of the ethical business plan using the links below
 * **[OKR 3: Reduce Energy Consumption](https://github.com/buhbba/SafeHaven/wiki/1.C:-OKR-3-%E2%80%90-Reduce-Energy-Consumption)**: Focuses on the objective to reduce household energy consumption via SafeHaven, including metrics, ethical impacts, and safeguards.
 * **[OKR 4: Enhance Smart Home Assistant Performance](wiki/1.C:-OKR-4-‐-Enhance-Smart-Home-Assistant-Performance)**: Describes the goals for improving SafeHaven's NLP and responsiveness, along with metrics, ethical considerations, and safeguards.
 * **[Cultural Policy](wiki/2:-Cultural-Policy)**: Outlines the core values and motivations that drive Sentinel Sphere Inc.'s ethical approach to innovation and user trust.
-* **[Ethics Policy](wiki/3.-Policy:-Ethics)**: Details the fundamental principles guiding our operations, product development, and company culture, ensuring integrity and accountability.
+* **[Ethics Policy](wiki/3:-Ethics-Policy)**: Details the fundamental principles guiding our operations, product development, and company culture, ensuring integrity and accountability.
 * **[YouTube Presentation](wiki/4:-YouTube-Presentation)**: A video presentation providing a visual overview of Sentinel Sphere Inc.'s ethical business plan and core principles.
 * **[References](wiki/5:-References)**: A list of sources and citations used throughout the ethical business plan documentation.
